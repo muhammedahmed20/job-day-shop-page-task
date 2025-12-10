@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  .breadcrumb {
+    color: #807f86;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+
+    span {
+      color: #3a3845;
+    }
+  }
+
+  .filter {
+    margin-bottom: 30px;
+    h2 {
+      font-family: Inter;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 22px;
+    }
+    h4 {
+      font-family: Inter;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 22px;
+      color: #3A3845;
+    }
+    .sort {
+      font-family: Inter;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  .shop-box {
+    h2 {
+      font-family: Inter;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    aside {
+      h3 {
+        font-family: Inter;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 22px;
+      }
+
+      .chooise {
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 22px;
+
+        input[type="checkbox"] {
+          width: 18px;
+          height: 18px;
+        }
+      }
+
+      .box {
+        width: 18px;
+        height: 18px;
+        border: 1px solid black;
+      }
+    }
+
+    .row {
+      h4 {
+        font-family: Inter;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 6%;
+        color: #3a3845;
+      }
+      h6 {
+        font-family: Inter;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0%;
+        color: #3a3845;
+      }
+      p {
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 22px;
+        color: #807f86;
+      }
+    }
+  }
+
+  .pag {
+    .num-box {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}

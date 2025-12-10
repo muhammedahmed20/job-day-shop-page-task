@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./style/bootstrap.css" />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- Fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>Shop page</title>
+  </head>
+  <body>
+    <!-- start shop section -->
+    <main class="container py-3 ">
+      <p class="breadcrumb mb-5">Home / <span> Shop</span></p>
+
+      <div
+        class="filter col-12 d-flex justify-content-between align-items-center mb"
+      >
+        <h2 class="d-lg-flex d-none">Showing 120 items</h2>
+        <div class="d-flex">
+          <img src="./assets/icons/Filters.svg" class="d-lg-none pe-2" alt="" />
+        <h4 class="mb-0 d-lg-none">FILTER</h4>
+        </div>
+        <div class="sort d-flex align-items-center col-lg-3 col-6">
+          <p class="pe-2 mb-0">Sort by:</p>
+          <div class="dropdown p-0 col-6">
+            <button
+              class="btn dropdown-toggle p-0 border-0 d-flex justify-content-between align-items-center col-12"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Name
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Name</a></li>
+              <li><a class="dropdown-item" href="#">Price</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="shop-box d-flex flex-lg-row flex-column justify-content-lg-between mb-3">
+        <h2 class="d-lg-none d-flex">Showing 120 items</h2>
+        <aside class="col-lg-3 col-0 d-lg-flex flex-lg-column d-none">
+          <div class="Category border-top border-1 border-black py-4">
+            <h3 class="mb-4">Category</h3>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Dinnerware" id="Dinnerware" />
+              <label for="Dinnerware">Dinnerware</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Ceramic" id="Ceramic" />
+              <label for="Ceramic">Ceramic</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Furniture" id="Furniture" />
+              <label for="Furniture">Furniture</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Decor" id="Decor" />
+              <label for="Decor">Decor Art</label>
+            </div>
+            <div
+              class="chooise col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Gifts" id="Gifts" />
+              <label for="Gifts">Gifts sets</label>
+            </div>
+          </div>
+          <div class="Category border-top border-1 border-black py-4">
+            <h3 class="mb-4">Price Range</h3>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="one" id="one" />
+              <label for="one">$0 - $10</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="two" id="two" />
+              <label for="two">$10 - $50</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="three" id="three" />
+              <label for="three">$50 - $100</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="four" id="four" />
+              <label for="four">$100 - $200</label>
+            </div>
+            <div
+              class="chooise col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="five" id="five" />
+              <label for="five">> $200</label>
+            </div>
+          </div>
+          <div
+            class="Category d-flex flex-column border-top border-1 border-black py-4"
+          >
+            <h3 class="mb-4">Color</h3>
+            <div
+              class="col-6 d-flex justify-content-between align-items-center"
+            >
+              <div class="box" style="background-color: #ffffff"></div>
+              <div class="box" style="background-color: #c69b7b"></div>
+              <div class="box" style="background-color: #ccd8ce"></div>
+              <div class="box" style="background-color: #b4555d"></div>
+              <div class="box" style="background-color: #9b92a1"></div>
+            </div>
+          </div>
+          <div class="Category border-top border-1 border-black py-4">
+            <h3 class="mb-4">Tags</h3>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Dinnerware" id="Dinnerware" />
+              <label for="Dinnerware">Dinnerware</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Ceramic" id="Ceramic" />
+              <label for="Ceramic">Ceramic</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Furniture" id="Furniture" />
+              <label for="Furniture">Furniture</label>
+            </div>
+            <div
+              class="chooise mb-3 col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Decor" id="Decor" />
+              <label for="Decor">Decor Art</label>
+            </div>
+            <div
+              class="chooise col-5 gap-2 d-flex justify-content-start align-items-center"
+            >
+              <input type="checkbox" name="Gifts" id="Gifts" />
+              <label for="Gifts">Gifts sets</label>
+            </div>
+          </div>
+        </aside>
+
+        <section class="row col-lg-8 col-12 g-0">
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+            <div class="col-lg-4 p-lg-0 p-lg-3 p-2 col-6">
+              <div class="col-12">
+                <img src="./assets/images/Image.png" class="mb-3 col-12" alt="">
+                <h4 class="mb-0">Small Ecru Ceramic Compote</h4>
+                <h6 class="mb-3">$49.00</h6>
+                <p class="mb-5">Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.</p>
+                <button type="button" class="btn btn-outline-dark col-12 rounded-0">Add to cart</button>
+              </div>
+            </div>
+        </section>
+      </div>
+      <div class="col-12 d-flex justify-content-lg-end justify-content-center mb-5">
+          <div class="pag d-flex justify-content-between align-items-center col-10 col-lg-2">
+            <i class="fa-solid fa-angle-left"></i>
+            <div class="num-box bg-dark text-white d-flex align-items-center justify-content-center p-3">1</div>
+            <div class="num-box border border-1 border-dark text-dark d-flex align-items-center justify-content-center p-3">2</div>
+            <div class="num-box text-dark d-flex align-items-center justify-content-center p-3">3</div>
+            <div class="num-box text-dark d-flex align-items-center justify-content-center p-3">4</div>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+    </main>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+  </body>
+</html>
